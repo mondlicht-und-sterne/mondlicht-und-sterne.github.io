@@ -1,0 +1,23 @@
+[
+  {
+    "titel": "Delivery - Post & GLS",
+    "beschreibung": "Versandschluss & Öffnungszeiten",
+    "url": "https://mondlicht-und-sterne.github.io/delivery/",
+    "emoji": "📦",
+    "highlight": true
+  },
+  {
+    "titel": "Dating-Phänomene",
+    "beschreibung": "Die dunkle Seite des Datens",
+    "url": "hhttps://mondlicht-und-sterne.github.io/dating/",
+    "emoji": "📅",
+    "highlight": false
+  },
+  {
+    "titel": "Expiration Date",
+    "beschreibung": "@Was läuft ab? Was musst du heute essen?",
+    "url": "https://mondlicht-und-sterne.github.io/expirationdate/",
+    "emoji": "📸",
+    "highlight": false
+  }
+]
