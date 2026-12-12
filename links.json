@@ -28,6 +28,13 @@
     "highlight": false
   },
   {
+    "titel": "We Love Codeberg",
+    "beschreibung": "Flathub Apps hosted on Codeberg",
+    "url": "https://github.com/mondlicht-und-sterne/welovecodeberg/",
+    "emoji": "📸",
+    "highlight": false
+  },
+  {
     "titel": "Acrylicons",
     "beschreibung": "Acrylic Icon Theme für Linux",
     "url": "https://mondlicht-und-sterne.github.io/acrylicons/",
