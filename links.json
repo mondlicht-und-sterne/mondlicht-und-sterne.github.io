@@ -17,42 +17,42 @@
     "titel": "Expiration Date",
     "beschreibung": "Was läuft ab? Was musst du heute essen?",
     "url": "https://mondlicht-und-sterne.github.io/expirationdate/",
-    "emoji": "📸",
+    "emoji": "⏳",
     "highlight": false
   },
   {
     "titel": "App Review",
     "beschreibung": "painted Flathub Apps",
     "url": "https://mondlicht-und-sterne.github.io/appreview/",
-    "emoji": "📸",
+    "emoji": "⭐",
     "highlight": false
   },
   {
     "titel": "We Love Codeberg",
     "beschreibung": "Flathub Apps hosted on Codeberg",
     "url": "https://mondlicht-und-sterne.github.io/welovecodeberg/",
-    "emoji": "📸",
+    "emoji": "💙",
     "highlight": false
   },
   {
     "titel": "Acrylicons",
     "beschreibung": "Acrylic Icon Theme für Linux",
     "url": "https://mondlicht-und-sterne.github.io/acrylicons/",
-    "emoji": "📸",
+    "emoji": "🎨",
     "highlight": false
   },
   {
     "titel": "Meissen",
     "beschreibung": "Alle Ortsteile, Straßen, Geschäfte, Vereine, Künstler, Märkte. Wird erweitert...",
     "url": "https://mondlicht-und-sterne.github.io/meissen/",
-    "emoji": "📸",
+    "emoji": "🏺",
     "highlight": false
   },
   {
     "titel": "Emergency Map Deutschland",
     "beschreibung": "Luftrettung • Seenotretter • Malteser • Johanniter • Notaufnahme • Wasserwacht • THW",
     "url": "https://mondlicht-und-sterne.github.io/emergency/",
-    "emoji": "📸",
+    "emoji": "🚨",
     "highlight": false
   }
 ]
