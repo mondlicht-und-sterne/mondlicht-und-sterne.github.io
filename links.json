@@ -1,6 +1,6 @@
 [
   {
-    "titel": "Delivery - Post & GLS",
+    "titel": "Delivery - Post & GLS",Deine Rezepte. Einfach. Lecker.
     "beschreibung": "Versandschluss & Öffnungszeiten",
     "url": "https://mondlicht-und-sterne.github.io/delivery/",
     "emoji": "📦",
@@ -71,15 +71,15 @@
   },
   {
     "titel": "Kochbuch",
-    "beschreibung": "Dein Kochbuch",
+    "beschreibung": "Deine Rezepte. Einfach. Lecker.",
     "url": "https://mondlicht-und-sterne.github.io/kochbuch/",
     "emoji": "🍳",
     "highlight": false
   },
   {
     "titel": "Grow Tracker",
-    "beschreibung": "Dein Grow Tracker",
-    "url": "https://mondlicht-und-sterne.github.io/growtracker/",
+    "beschreibung": "Deine Pflanzen. Dein Wachstum.",
+    "url": "https://mondlicht-und-sterne.github.io/grow/",
     "emoji": "🌱",
     "highlight": false
   }
