@@ -54,5 +54,19 @@
     "url": "https://mondlicht-und-sterne.github.io/emergency/",
     "emoji": "🚨",
     "highlight": true
+  },
+  {
+    "titel": "coffee.log",
+    "beschreibung": "tracking your drinking coffee ",
+    "url": "https://mondlicht-und-sterne.github.io/coffeelog/",
+    "emoji": "🏺",
+    "highlight": false
+  },
+  {
+    "titel": "tealog",
+    "beschreibung": "tracking your drinking tea",
+    "url": "https://mondlicht-und-sterne.github.io/tealog/",
+    "emoji": "🚨",
+    "highlight": false
   }
 ]
