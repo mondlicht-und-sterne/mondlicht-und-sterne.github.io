@@ -68,5 +68,19 @@
     "url": "https://mondlicht-und-sterne.github.io/tealog/",
     "emoji": "🍵",
     "highlight": false
+  },
+  {
+    "titel": "Kochbuch",
+    "beschreibung": "Dein Kochbuch",
+    "url": "https://mondlicht-und-sterne.github.io/kochbuch/",
+    "emoji": "🍳",
+    "highlight": false
+  },
+  {
+    "titel": "Grow Tracker",
+    "beschreibung": "Dein Grow Tracker",
+    "url": "https://mondlicht-und-sterne.github.io/growtracker/",
+    "emoji": "🌱",
+    "highlight": false
   }
 ]
