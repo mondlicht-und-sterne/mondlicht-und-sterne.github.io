@@ -17,8 +17,13 @@
   h1 { text-align: center; font-size: 28px; margin: 20px 0 6px; }
   .sub { text-align: center; color: #aaa; margin-bottom: 28px; font-size: 15px; }
 
-  /* NEU: 2 NEBENEINANDER */
-  #links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  /* NEU: 3 NEBENEINANDER */
+  #links { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+
+  /* Auf dem Handy: 2 nebeneinander, damit es nicht zu schmal wird */
+  @media (max-width: 500px) {
+    #links { grid-template-columns: 1fr 1fr; }
+  }
 
   .card {
     display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px;
