@@ -1,84 +1,72 @@
 [
   {
     "titel": "Delivery - Post & GLS",
-    "beschreibung": "Versandschluss & Öffnungszeiten",
     "url": "https://mondlicht-und-sterne.github.io/delivery/",
     "emoji": "📦",
     "highlight": false
   },
   {
     "titel": "Dating-Phänomene",
-    "beschreibung": "Die dunkle Seite des Datens",
     "url": "https://mondlicht-und-sterne.github.io/dating/",
     "emoji": "💔",
     "highlight": false
   },
   {
     "titel": "Expiration Date",
-    "beschreibung": "Was läuft ab? Was musst du heute essen?",
     "url": "https://mondlicht-und-sterne.github.io/expirationdate/",
     "emoji": "⏳",
     "highlight": false
   },
   {
-    "titel": "App Review",
-    "beschreibung": "painted Flathub Apps",
+    "titel": "Flathub App Review",
     "url": "https://mondlicht-und-sterne.github.io/appreview/",
     "emoji": "⭐",
     "highlight": false
   },
   {
     "titel": "We Love Codeberg",
-    "beschreibung": "Flathub Apps hosted on Codeberg",
     "url": "https://mondlicht-und-sterne.github.io/welovecodeberg/",
     "emoji": "💙",
     "highlight": false
   },
   {
     "titel": "Acrylicons",
-    "beschreibung": "Acrylic Icon Theme für Linux",
     "url": "https://mondlicht-und-sterne.github.io/acrylicons/",
     "emoji": "🎨",
     "highlight": false
   },
   {
     "titel": "Meissen",
-    "beschreibung": "Alle Ortsteile, Straßen, Geschäfte, Vereine, Künstler, Märkte. Wird erweitert...",
     "url": "https://mondlicht-und-sterne.github.io/meissen/",
     "emoji": "🏺",
     "highlight": false
   },
   {
     "titel": "Emergency Map Deutschland",
-    "beschreibung": "Seenotretter • Notaufnahme • Wasserwacht",
     "url": "https://mondlicht-und-sterne.github.io/emergency/",
     "emoji": "🚨",
     "highlight": false
   },
   {
     "titel": "coffee.log",
-    "beschreibung": "tracking your drinking coffee ",
     "url": "https://mondlicht-und-sterne.github.io/coffeelog/",
     "emoji": "☕",
     "highlight": false
   },
   {
     "titel": "tealog",
-    "beschreibung": "tracking your drinking tea",
     "url": "https://mondlicht-und-sterne.github.io/tealog/",
     "emoji": "🍵",
     "highlight": false
   },
   {
     "titel": "Kochbuch",
-    "beschreibung": "Deine Rezepte. Einfach. Lecker.",
     "url": "https://mondlicht-und-sterne.github.io/kochbuch/",
     "emoji": "🍳",
     "highlight": false
   },
   {
     "titel": "Grow Tracker",
-    "beschreibung": "Deine Pflanzen. Dein Wachstum.",
     "url": "https://mondlicht-und-sterne.github.io/grow/",
     "emoji": "🌱",
     "highlight": false
